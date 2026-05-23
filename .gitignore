@@ -1,0 +1,7 @@
+# Ignore everything by default
+*
+
+# Then explicitly un-ignore what we want to commit
+!.gitignore
+!notebook.ipynb
+!AI_USAGE.md
